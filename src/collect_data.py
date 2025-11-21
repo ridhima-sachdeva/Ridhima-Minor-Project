@@ -5,7 +5,7 @@ import os
 import csv
 
 DATA_DIR = "data/landmarks"
-GESTURES = ['B', 'C', 'R', 'Y', 'V']
+GESTURES = ['B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'R', 'Y', 'V']
 
 mp_hands = mp.solutions.hands
 mp_drawing = mp.solutions.drawing_utils

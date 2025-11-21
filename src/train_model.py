@@ -6,7 +6,8 @@ import tensorflow as tf
 DATA_DIR = "data/landmarks"
 MODEL_DIR = "models"
 
-GESTURES = ['B', 'C', 'R', 'Y', 'V']
+GESTURES = ['B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'R', 'Y', 'V']
+
 
 os.makedirs(MODEL_DIR, exist_ok=True)
 
